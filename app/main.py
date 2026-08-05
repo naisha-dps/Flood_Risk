@@ -46,8 +46,9 @@ app = FastAPI(
 
 
 origins = [
-    "http://localhost:3000",  
-    "http://localhost:5173",  
+    "http://localhost:3000",
+    "http://localhost:5173",
+    "https://frontend-azure-gamma-18.vercel.app",
 
 ]
 
