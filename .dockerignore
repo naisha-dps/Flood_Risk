@@ -1,0 +1,9 @@
+frontend/
+.git
+.gitignore
+__pycache__/
+*.pyc
+.env
+disaster_response.db
+*.bundle
+README.md
